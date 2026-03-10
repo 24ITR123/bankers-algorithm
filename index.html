@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Banker's Algorithm Simulator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Banker's Algorithm Simulator</h1>
+        <div class="controls">
+            <label>Processes: <input type="number" id="processCount" min="1" value="3"></label>
+            <label>Resource types: <input type="number" id="resourceCount" min="1" value="3"></label>
+            <button id="generateBtn">Generate Tables</button>
+        </div>
+
+        <div id="tables"></div>
+
+        <div class="actions">
+            <button id="calcNeedBtn" disabled>Generate Need Matrix</button>
+            <button id="safeSeqBtn" disabled>Find Safe Sequence</button>
+            <button id="resetBtn">Reset</button>
+        </div>
+
+        <div id="results" class="results">
+            <h2>Results</h2>
+            <div id="available"></div>
+            <div id="need"></div>
+            <div id="safeSequence"></div>
+            <div id="state"></div>
+        </div>
+
+        <div id="requestPanel" class="results" style="display:none;">
+            <h2>Resource Request Simulation</h2>
+            <label for="procSelect">Process:</label>
+            <select id="procSelect"></select>
+            <div id="requestInputs"></div>
+            <button id="requestBtn">Request Resources</button>
+            <div id="requestResult"></div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
